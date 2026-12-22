@@ -1,0 +1,42 @@
+% 摘要单独编页。中文题目与封面两行共用同一份文本。
+\pagenumbering{Roman}
+\pagestyle{plain}
+\phantomsection
+\addcontentsline{toc}{section}{摘~要}
+{\centering
+    {\hei\fontsize{18bp}{30bp}\selectfont \showcontenttitle\showcontenttitleSecond\par}
+    \vspace{30bp}
+    {\hei\fontsize{14bp}{24bp}\selectfont 摘~要\par}
+}
+\vspace{12bp}
+{\song\fontsize{12bp}{20bp}\selectfont
+本科生毕业论文在定稿前往往要经过多次修改。增加一幅插图，可能使后面几张图的编号发生变化；在绪论中补充一段文字，也可能使目录中的页码失效。为了说明这些变化在论文中怎样传递，本文以一篇包含中英文摘要、两章正文和参考文献的短文为例，给出从安排章节到核对打印稿的完整过程。
+
+示例先将封面题目分成两行，并在中文摘要和正文奇数页的页眉中使用完整题目。随后按章、节和小节组织正文，用同一组标题生成目录。第一章以两个互不重叠的样本组为例，说明怎样在正文中引出公式、解释符号和标注序号。三线表列出常用的字号，校训图则用来说明插图与图题的相对位置。第二章列举期刊论文、会议论文和电子资源的引用方式，并从第二章回引第一章的图表，检查读者能否根据编号找到对应内容。
+
+核对时分别查看正文中的引用、图表旁的题注和目录中的页码。同一章中的图和表分别从一开始编号。引用上一章的插图时，图号仍保留该图所在的章号。摘要和正文各自编排页码，目录中的页码与读者翻到的印刷页码相符。导出论文后，逐页查看标题是否与下文分离、图题是否随图换页、文献条目是否跨页断开。
+
+上述检查可以在内容修改后重复进行。即使两份文档的页数相同，读者仍需核对文字、编号和实际落在纸面上的位置，才能判断它们是否适合提交。\par}
+\vspace{20bp}
+{\noindent\hei\fontsize{12bp}{16bp}\selectfont 关键词：毕业论文，版式设计，交叉引用\par}
+
+\newpage
+\phantomsection
+\addcontentsline{toc}{section}{Abstract}
+{\centering\setmainfont{Arial Black}
+    {\fontsize{15bp}{24bp}\selectfont Thesis Formatting at Fuzhou University\par}
+    \vspace{30bp}
+    {\fontsize{14bp}{24bp}\selectfont Abstract\par}
+}
+\vspace{12bp}
+{\fontsize{12bp}{16bp}\selectfont
+An undergraduate thesis may go through many revisions before submission. Inserting a figure can change the numbers of all subsequent figures in the same chapter. Adding a paragraph to the introduction can move a section to another page without changing its title. This example follows a short thesis through these changes and shows how to check the printed copy against its contents and references.
+
+The example begins with a title set on two lines on the cover. The same words appear together above the Chinese abstract and at the top of odd pages in the main text. The headings that divide the text into chapters, sections and subsections also supply the entries in the table of contents. The first chapter uses two disjoint groups of observations to show how to introduce an equation, explain its symbols and refer to it by number. A table lists the type sizes used in the thesis. An illustration of the university motto shows where a caption belongs in relation to an image.
+
+The second chapter cites a journal article, a conference paper and an online resource. It also refers back to the table and the illustration in the first chapter. A reader can use these references to check whether the chapter number in each caption still identifies the original location. Figures and tables have separate sequences, so the first figure and the first table in a chapter can share the same number. The abstracts and the main text also have separate page sequences. Each entry in the contents should lead to the page that carries the printed number beside that entry.
+
+The last step is to examine the exported document one page at a time. A heading should stay with the paragraph that follows it. A caption should stay with its illustration, and a single reference should fit on one page. These checks can be repeated after each revision. Two copies may have the same number of pages even when a heading, a caption or a reference has moved. Comparing the words and numbers on each page with their positions on the printed sheet helps the author identify the differences that matter before submission.\par}
+\vspace{16bp}
+{\noindent\setmainfont{Arial Black}\fontsize{12bp}{16bp}\selectfont Key words: undergraduate thesis, page layout, cross-references\par}
+\newpage

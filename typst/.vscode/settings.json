@@ -1,0 +1,4 @@
+{
+    "tinymist.fontPaths": ["${workspaceFolder}/font"],
+    "tinymist.outputPath": "$root/$dir/build/$name"
+}

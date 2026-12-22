@@ -1,0 +1,33 @@
+% 正文各级标题的行距和段后间距见撰写规范第六节。
+\ctexset{
+    section={
+        format=\hei\centering\fontsize{18bp}{20bp}\selectfont,
+        name={第,章}, number=\arabic{section},
+        beforeskip=0pt, afterskip=30bp, aftername=\quad
+    },
+    subsection={
+        format=\hei\raggedright\fontsize{16bp}{20bp}\selectfont,
+        number=\thesection.\arabic{subsection},
+        beforeskip=0pt, afterskip=18bp, aftername=\quad
+    },
+    subsubsection={
+        format=\hei\raggedright\fontsize{15bp}{20bp}\selectfont,
+        number=\thesubsection.\arabic{subsubsection},
+        indent=24bp, beforeskip=0pt, afterskip=12bp, aftername=\quad
+    },
+    paragraph={
+        format=\hei\raggedright\fontsize{12bp}{20bp}\selectfont,
+        number=\thesubsubsection.\arabic{paragraph},
+        indent=24bp, beforeskip=0pt, afterskip=6bp, aftername=\quad,
+        runin=false
+    }
+}
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{4}
+\fontsize{12bp}{20bp}\selectfont
+\setlength{\parindent}{24bp}
+% 公式前后各保留一行空隙。
+\setlength{\abovedisplayshortskip}{20bp}
+\setlength{\abovedisplayskip}{20bp}
+\setlength{\belowdisplayshortskip}{20bp}
+\setlength{\belowdisplayskip}{20bp}

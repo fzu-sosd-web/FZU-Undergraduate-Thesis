@@ -1,10 +1,10 @@
 %-------------------------------------------------------
 %-                          包                           -%
 %-------------------------------------------------------
-\usepackage{ctex} % 自动处理中文和字体
+% ctexart 已加载 ctex，中文字体统一从 font/ 读取。
 \usepackage{url}
 \usepackage[backend=biber,style=numeric-comp,sorting=none,gbpub=false,bibstyle=gb7714-2015,citestyle=gb7714-2015,
-  gbpunctin=false,gbnamefmt=lowercase,
+  gbpunctin=true,gbnamefmt=uppercase,
 ]{biblatex}
 
 \usepackage{amsmath, amsfonts, amssymb}
@@ -12,13 +12,11 @@
 \usepackage{threeparttable}
 \usepackage{multicol}
 \usepackage{multirow}
-\usepackage{fancyhdr}
 \usepackage{latexsym}
 \usepackage{mathrsfs}
 \usepackage{wasysym}
 \usepackage{enumerate}
-\usepackage{titlesec}
-\usepackage{epstopdf}
+
 \usepackage{caption}
 \usepackage{graphicx, subfig} %图包
 \usepackage{float}
@@ -33,7 +31,7 @@
 
 \usepackage[absolute,overlay]{textpos}
 % \usepackage{tocloft}
-\usepackage{hyperref} % href蓝链, 可以删除
+\usepackage[hidelinks]{hyperref}
 \usepackage{pdfpages} % 插入pdf文件
 \usepackage{makecell} % 
 
@@ -43,6 +41,9 @@
   left=25mm,
   right=20mm,
   top=25mm,
+  headheight=21bp,
+  headsep=17bp,
+  footskip=30bp,
   bottom=20mm,
   % showframe,         % 保持开启以观察页面效果
   asymmetric         % 关键：强制所有页边距一致，不镜像
@@ -50,7 +51,9 @@
 %论文尺寸为A4，全文页面设置为：上下2.54cm，左右3.17cm，含有大量图表可微调。页边距0.5cm
 % \geometry{a4paper,left=3.17cm,right=3.17cm,top=2.54cm,bottom=2.54cm,bindingoffset=0.5cm} 
 
-\setCJKmainfont{simsun.ttc} %文中中文为宋体
+\setCJKsansfont[Path=font/,AutoFakeBold]{simhei.ttf}
+\setCJKmonofont[Path=font/]{simfang.ttf}
+\setCJKmainfont[Path=font/,AutoFakeBold]{simsun.ttc} %文中中文为宋体
 \setmainfont{Times New Roman} %文中英文为新罗马
 \setlength{\baselineskip}{20pt} %行距为固定值20磅
 
@@ -58,48 +61,52 @@
 %-------------------------------------------------------
 %-                        字体设置                       -%
 %-------------------------------------------------------
-\setCJKfamilyfont{song}{simsun.ttc}
-\setCJKfamilyfont{fs}{simfang.ttf}
-\setCJKfamilyfont{kai}{simkai.ttf}
-\setCJKfamilyfont{hei}{simhei.ttf}
+\setCJKfamilyfont{song}[Path=font/]{simsun.ttc}
+\setCJKfamilyfont{fs}[Path=font/]{simfang.ttf}
+\setCJKfamilyfont{kai}[Path=font/]{simkai.ttf}
+\setCJKfamilyfont{hei}[Path=font/,AutoFakeBold]{simhei.ttf}
 
 \newcommand{\song}{\CJKfamily{song}}    % 宋体   (simsun.ttc)
-\newcommand{\fs}{\CJKfamily{fs}}        % 仿宋体  (simfs.ttf)
+\newcommand{\fs}{\CJKfamily{fs}}        % 仿宋体  (simfang.ttf)
 \newcommand{\kai}{\CJKfamily{kai}}      % 楷体   (simkai.ttf)
 \newcommand{\hei}{\CJKfamily{hei}}      % 黑体   (simhei.ttf)
 
 %设置加粗体
 %加粗楷体
-\setCJKfamilyfont{kaitib}{simkai.ttf}[AutoFakeBold]
+\setCJKfamilyfont{kaitib}[Path=font/,AutoFakeBold]{simkai.ttf}
 \newcommand{\kaitib}{\CJKfamily{kaitib}}
 %加粗仿宋体
-\setCJKfamilyfont{fangsongti}{simfang.ttf}[AutoFakeBold]
+\setCJKfamilyfont{fangsongti}[Path=font/,AutoFakeBold]{simfang.ttf}
 \newcommand{\fangsongti}{\CJKfamily{fangsongti}}
 %加粗黑体
-\setCJKfamilyfont{heitib}{simhei.ttf}[AutoFakeBold]
+\setCJKfamilyfont{heitib}[Path=font/,AutoFakeBold]{simhei.ttf}
 \newcommand{\heitib}{\CJKfamily{heitib}}
 %加粗宋体
-\setCJKfamilyfont{songtib}{simsun.ttc}[AutoFakeBold]
+\setCJKfamilyfont{songtib}[Path=font/,AutoFakeBold]{simsun.ttc}
 \newcommand{\songtib}{\CJKfamily{songtib}}
 %正文加粗快捷键
+\providecommand{\songti}{\song}
+\providecommand{\heiti}{\hei}
+\providecommand{\kaishu}{\kai}
+\providecommand{\fangsong}{\fs}
 \newcommand{\tbf}{\bfseries \songtib}
 %-------------------------------------------------------
 %-                          字号设置                     -%
 %-------------------------------------------------------
-\newcommand{\chuhao}{\fontsize{42pt}{\baselineskip}\selectfont}
-\newcommand{\xiaochuhao}{\fontsize{36pt}{\baselineskip}\selectfont}
-\newcommand{\yihao}{\fontsize{26pt}{\baselineskip}\selectfont}
-\newcommand{\xiaoyihao}{\fontsize{24pt}{\baselineskip}\selectfont}
-\newcommand{\erhao}{\fontsize{22pt}{\baselineskip}\selectfont}
-\newcommand{\xiaoerhao}{\fontsize{18pt}{\baselineskip}\selectfont}
-\newcommand{\sanhao}{\fontsize{16pt}{\baselineskip}\selectfont}
-\newcommand{\xiaosanhao}{\fontsize{15pt}{\baselineskip}\selectfont}
-\newcommand{\sihao}{\fontsize{14pt}{\baselineskip}\selectfont}
-\newcommand{\xiaosihao}{\fontsize{12pt}{\baselineskip}\selectfont}
-\newcommand{\wuhao}{\fontsize{10.5pt}{\baselineskip}\selectfont}
-\newcommand{\xiaowuhao}{\fontsize{9pt}{\baselineskip}\selectfont}
-\newcommand{\liuhao}{\fontsize{7.5pt}{\baselineskip}\selectfont}
-\newcommand{\qihao}{\fontsize{5.5pt}{\baselineskip}\selectfont}
+\newcommand{\chuhao}{\fontsize{42bp}{20bp}\selectfont}
+\newcommand{\xiaochuhao}{\fontsize{36bp}{20bp}\selectfont}
+\newcommand{\yihao}{\fontsize{26bp}{20bp}\selectfont}
+\newcommand{\xiaoyihao}{\fontsize{24bp}{20bp}\selectfont}
+\newcommand{\erhao}{\fontsize{22bp}{20bp}\selectfont}
+\newcommand{\xiaoerhao}{\fontsize{18bp}{20bp}\selectfont}
+\newcommand{\sanhao}{\fontsize{16bp}{20bp}\selectfont}
+\newcommand{\xiaosanhao}{\fontsize{15bp}{20bp}\selectfont}
+\newcommand{\sihao}{\fontsize{14bp}{20bp}\selectfont}
+\newcommand{\xiaosihao}{\fontsize{12bp}{20bp}\selectfont}
+\newcommand{\wuhao}{\fontsize{10.5bp}{20bp}\selectfont}
+\newcommand{\xiaowuhao}{\fontsize{9bp}{20bp}\selectfont}
+\newcommand{\liuhao}{\fontsize{7.5bp}{20bp}\selectfont}
+\newcommand{\qihao}{\fontsize{5.5bp}{20bp}\selectfont}
 %-------------------------------------------------------
 %-                       自定义枚举列表格式              -%
 %-------------------------------------------------------
@@ -113,6 +120,8 @@
 %-------------------------------------------------------
 \newtheorem{theorem}{\hskip 2em定理}[section]
 \newtheorem{definition}{\hskip 2em定义}[section]
+% 定义紧接正文，避免列表环境额外插入段间距。
+\AddToHook{env/definition/begin}{\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}}
 \newtheorem{exam}{\hskip 2em例}[section]
 \newtheorem{note}{\hskip 2em注}[section]
 \newtheorem{proof}{{\it \hskip 2em\textbf{证明}}}[section]
@@ -120,7 +129,7 @@
 \renewcommand{\tablename}{\song 表}
 \renewcommand{\figurename}{\song 图}
 \renewcommand{\refname}{\centerline {参考文献}}
-\renewcommand{\contentsname}{\fontsize{15.75pt}{\baselineskip}\selectfont \textbf{目~~~~录}}
+\renewcommand{\contentsname}{\hei\fontsize{18bp}{20bp}\selectfont 目\quad 录}
 \renewcommand{\thefootnote}{\arabic{footnote}}
 \renewcommand{\theequation}{\thesection-\arabic{equation}}
 \renewcommand{\thefigure}{\thesection-\arabic{figure}}
@@ -166,7 +175,9 @@
 %-------------------------------------------------------
 %-                        文献来源                       -%
 %-------------------------------------------------------
-\addbibresource{Text/reference.bib}
+\addbibresource{text/reference.bib}
+% 电子资源的出版年与访问日期分别使用圆括号和方括号。
+\DeclareFieldFormat[online]{date}{\mkbibparens{#1}}
 %-------------------------------------------------------
 %-                        Page Control                  -%
 %-------------------------------------------------------
@@ -181,23 +192,36 @@
 %二级标题（如：1.1研究背景及意义），首行缩进2个汉字
 %三级标题（如：1.1.1研究背景），首行缩进4个汉字
 \titlecontents{section}[0em]
-{\fontsize{12pt}{\baselineskip}\selectfont}
+{\fontsize{12bp}{20bp}\selectfont}
 {\hspace*{3em}\contentslabel{3em}\ }%
 {}
 {\titlerule*[0.7pc]{$\cdot$}\contentspage\hspace*{1em}}%
 
 \titlecontents{subsection}[0em]
-{\fontsize{12pt}{\baselineskip}\selectfont}
+{\fontsize{12bp}{20bp}\selectfont}
 {\hspace*{3em}\contentslabel{1.5em}\ }% \hspace*{3em}效果不好
 {}
 {\titlerule*[0.7pc]{$\cdot$}\contentspage\hspace*{1em}}%
 
 \titlecontents{subsubsection}[0em]
-{\fontsize{12pt}{\baselineskip}\selectfont}
+{\fontsize{12bp}{20bp}\selectfont}
 {\hspace*{4em}\contentslabel{2em}\ }%
 {}
 {\titlerule*[0.7pc]{$\cdot$}\contentspage\hspace*{1em}}%
-\renewcommand{\baselinestretch}{1.1}
+\titlecontents{paragraph}[6em]
+{\fontsize{12bp}{20bp}\selectfont}
+{\contentslabel{4em}\ }{}{\titlerule*[0.7pc]{$\cdot$}\contentspage\hspace*{1em}}
+
+\renewcommand{\baselinestretch}{1}
+\setlength{\parskip}{0pt}
+\counterwithin*{figure}{section}
+\counterwithin*{table}{section}
+\renewcommand*{\bibfont}{\song\fontsize{10.5bp}{17bp}\selectfont\interlinepenalty=10000\relax}
+\setlength{\bibitemsep}{3bp}
+\DeclareCaptionFont{thesis}{\song\fontsize{10.5bp}{16bp}\selectfont}
+\captionsetup{font=thesis}
+\captionsetup[table]{position=above}
+\setlength{\intextsep}{20bp}
 
 
 % 确保公式编号按章节划分，并包含章节号
@@ -211,8 +235,8 @@
 \makeatletter % 允许访问宏包内部命令
 % #1 代表由 \theequation 生成的纯数字编号 (例如 "1-1")
 % 我们将其格式化为 "公式 (#1)"
-\def\tagform@#1{\maketag@@@{\text{公式 }（#1）\@@italiccorr}}
+\def\tagform@#1{\maketag@@@{\text{公式（#1）}\@@italiccorr}}
 \makeatother
 
 
-\input{Text/titlepage-define} % 自定义封面命令
+\input{text/titlepage-define} % 自定义封面命令

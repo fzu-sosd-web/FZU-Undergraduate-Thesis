@@ -5,19 +5,20 @@
 %-                yjader@foxmail.com                   -%
 %-------------------------------------------------------%
 
-\documentclass[twoside]{ctexart}
+\documentclass[twoside,fontset=none]{ctexart}
 
 %--------------------预定义--------------------
-\input{Text/pre-defined}
+\input{text/pre-defined}
 
 \title{本科生毕业设计（论文）} % 可以修改为 "本科生毕业论文（文献综述 / 外文原文及翻译...等）"
 \contenttitle{福州大学本科生毕业论文}
-\contenttitleSecond{\LaTeX 模板} % 第二行标题, 可以留空
-\author{亦瑾}
+\contenttitleSecond{排版示例} % 第二行标题, 可以留空
+\author{请填写姓名}
 \institute{计算机与大数据学院}
 \major{计算机科学与技术}
-% \studentid{00000000}
-\date{110年3月7日} % 日期可以修改为实际日期
+\studentid{请填写学号}
+\studentgrade{20XX 级}
+\date{20XX 年 X 月 X 日} % 日期可以修改为实际日期
 %%% 签名图片暂时没有办法配置为变量, 请在 titlepage-define.tex 中修改
 
 
@@ -25,29 +26,32 @@
 \begin{document}
 \raggedbottom %让页面上对齐width=
 %--------------------封面页--------------------
-% \input{Text/Titlepage}
+% \input{text/Titlepage}
+\hypersetup{pageanchor=false}
 \maketitle
+\hypersetup{pageanchor=true}
 
 %--------------------声明页--------------------
-% 将学校的word编辑后保存为pdf, 上传到Text (暂未找到直接插入word页面的方式)
-% \includepdf[pages={1}]{Text/9.福州大学本科生毕业设计（论文）诚信承诺书.pdf}
+% 将学校的word编辑后保存为pdf, 上传到text (暂未找到直接插入word页面的方式)
+% \includepdf[pages={1}]{text/9.福州大学本科生毕业设计（论文）诚信承诺书.pdf}
 
 %--------------------摘要页--------------------
-\input{Text/Abstract}
+\input{text/Abstract}
 
 %--------------------目录页--------------------
-\input{Text/Table of contents}
+\input{text/Table of contents}
 
 %--------------------章节--------------------
-\input{Text/formate of section title}
-\input{Text/Chapter_1}
-\input{Text/Chapter_2}
+\input{text/formate of section title}
+\input{text/Chapter_1}
+\input{text/Chapter_2}
+\input{text/Conclusion}
 
 %--------------------参考文献--------------------
 
-\input{Text/Reference}
+\input{text/Reference}
 
 %--------------------致谢页--------------------
-\input{Text/Acknowledgement}
+\input{text/Acknowledgement}
 
 \end{document}

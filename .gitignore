@@ -1,3 +1,8 @@
 tmp/
+build/
 
 .DS_Store
+
+/typst/main.pdf
+/word/~$*.docx
+/word/~$*.dotx
